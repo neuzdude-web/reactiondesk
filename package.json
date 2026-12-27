@@ -1,0 +1,11 @@
+{
+  "name": "reactiondesk-feed",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node local.mjs",
+    "test": "node test.mjs",
+    "validate": "node validate-artifact.mjs"
+  }
+}
